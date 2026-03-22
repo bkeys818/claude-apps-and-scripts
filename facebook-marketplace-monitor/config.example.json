@@ -1,0 +1,38 @@
+{
+  "_comment": "Copy this file to config.json and fill in your values.",
+
+  "searches": [
+    {
+      "_comment": "Add as many search blocks as you want.",
+      "name": "Standing Desk",
+      "query": "standing desk",
+      "location": "seattle",
+      "min_price": 50,
+      "max_price": 400,
+      "radius": 40,
+      "condition": ["new", "used_like_new", "used_good", "used_fair"]
+    },
+    {
+      "name": "Mechanical Keyboard",
+      "query": "mechanical keyboard",
+      "location": "seattle",
+      "max_price": 150,
+      "radius": 25
+    }
+  ],
+
+  "output_file": "listings.json",
+
+  "email": {
+    "_comment": [
+      "For Gmail: use an App Password (not your account password).",
+      "Create one at https://myaccount.google.com/apppasswords",
+      "Remove this _comment key before use."
+    ],
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587,
+    "from": "your-email@gmail.com",
+    "password": "your-app-password-here",
+    "to": "your-email@gmail.com"
+  }
+}

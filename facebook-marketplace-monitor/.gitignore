@@ -1,0 +1,6 @@
+config.json
+seen_listings.json
+listings.json
+browser_profile/
+*.log
+__pycache__/
